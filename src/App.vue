@@ -1,15 +1,17 @@
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js + TypeScript App"/>
+  <TestComponent/>
+  <UserCardComponent/>
 </template>
 
 <script lang="ts">
 import { Options, Vue } from 'vue-class-component';
-import HelloWorld from './components/HelloWorld.vue';
+import TestComponent from './components/TestComponent.vue';
+import UserCardComponent from './components/UserCardComponent.vue'
 
 @Options({
   components: {
-    HelloWorld,
+    TestComponent,
+    UserCardComponent
   },
 })
 export default class App extends Vue {}
@@ -17,11 +19,16 @@ export default class App extends Vue {}
 
 <style lang="scss">
 #app {
+  max-width: 1920px;       
+  width: 90%;             
+  min-width: 800px;
+  margin: 60px auto 0;   
   font-family: Avenir, Helvetica, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-align: center;
   color: #2c3e50;
-  margin-top: 60px;
+  box-sizing: border-box; 
+  padding: 0 15px; 
 }
 </style>
